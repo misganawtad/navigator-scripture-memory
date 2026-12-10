@@ -156,23 +156,9 @@ label.ui-checkboxradio-label {
   word-wrap: break-word;
 }
 
-.front-nav-btn {
-  flex: 0 0 34px;
-  height: 34px;
-  border: 1px solid #3388cc;
-  border-radius: 50%;
-  background: #ffffff;
-  color: #3388cc;
-  font-size: 20px;
-  line-height: 1;
-  font-weight: bold;
-  cursor: pointer;
-}
 
-.front-nav-btn:disabled {
-  opacity: 0.35;
-  cursor: default;
-}
+
+
 
 .front-dots {
   display: flex;
