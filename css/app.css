@@ -109,3 +109,88 @@ label.ui-checkboxradio-label {
     font-size: 18px;
     color: #333;
 }
+
+/* ===============================
+   Front Verses Single-View Slider
+================================ */
+
+#current-verse-display {
+  margin: 15px 0;
+  padding: 10px 12px;
+  border: 2px dashed #3388cc;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+.front-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.front-label {
+  color: #3388cc;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+}
+
+.front-counter {
+  font-size: 12px;
+  font-weight: bold;
+  color: #555;
+}
+
+.front-slider-viewport {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  touch-action: pan-y;
+}
+
+.front-slide-content {
+  flex: 1;
+  min-width: 0;
+  font-style: italic;
+  line-height: 1.45;
+  word-wrap: break-word;
+}
+
+.front-nav-btn {
+  flex: 0 0 34px;
+  height: 34px;
+  border: 1px solid #3388cc;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #3388cc;
+  font-size: 20px;
+  line-height: 1;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.front-nav-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.front-dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.front-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c5d9ea;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.front-dot.active {
+  background: #3388cc;
+}
