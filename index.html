@@ -28,10 +28,20 @@
   <option value="or">Oromiffa</option>
   <option value="en">English</option>
 </select>
-    <div id="current-verse-display" style="margin: 15px 0; padding: 10px; border: 2px dashed #3388cc; border-radius: 8px; background: #f9f9f9; display: none;">
-    <small style="color: #3388cc; font-weight: bold;">CURRENTLY MEMORIZING:</small>
-    <div id="display-text" style="font-style: italic; margin-top: 5px;"></div>
-    </div>
+    <div id="current-verse-display" style="display: none;">
+  <div class="front-header-row">
+    <small class="front-label">FRONT VERSES:</small>
+    <span id="front-counter" class="front-counter">1 / 1</span>
+  </div>
+
+  <div id="front-slider-viewport" class="front-slider-viewport">
+    <button type="button" id="front-prev-btn" class="front-nav-btn" aria-label="Previous verse">&lsaquo;</button>
+    <div id="display-text" class="front-slide-content"></div>
+    <button type="button" id="front-next-btn" class="front-nav-btn" aria-label="Next verse">&rsaquo;</button>
+  </div>
+
+  <div id="front-dots" class="front-dots"></div>
+</div>
 
 <!-- ================= AMHARIC ================= -->
 <div class="lang-content" data-lang="am">
