@@ -112,8 +112,6 @@ $(document).on("pagecreate", "#home", function () {
         var $display = $("#current-verse-display");
         var $displayText = $("#display-text");
         var $counter = $("#front-counter");
-        var $prevBtn = $("#front-prev-btn");
-        var $nextBtn = $("#front-next-btn");
         var $dots = $("#front-dots");
 
         if (!ids.length) {
@@ -141,9 +139,6 @@ $(document).on("pagecreate", "#home", function () {
         $counter.text((activeSlideIndex + 1) + " / " + slides.length);
 
         var hasMultiple = slides.length > 1;
-        $prevBtn.toggle(hasMultiple).prop("disabled", activeSlideIndex <= 0);
-        $nextBtn.toggle(hasMultiple).prop("disabled", activeSlideIndex >= slides.length - 1);
-
         if (hasMultiple) {
             var dotHtml = slides.map(function (_, idx) {
                 var activeClass = idx === activeSlideIndex ? " active" : "";
@@ -166,16 +161,6 @@ $(document).on("pagecreate", "#home", function () {
         activeSlideIndex = newIndex;
         updateTopDisplay();
     }
-
-    $(document).on("click", "#front-prev-btn", function (e) {
-        e.preventDefault();
-        goToSlide(activeSlideIndex - 1);
-    });
-
-    $(document).on("click", "#front-next-btn", function (e) {
-        e.preventDefault();
-        goToSlide(activeSlideIndex + 1);
-    });
 
     $(document).on("click", ".front-dot", function (e) {
         e.preventDefault();
@@ -225,7 +210,6 @@ $(document).on("pagecreate", "#home", function () {
     });
 
     $(document).on("mousedown", "#front-slider-viewport", function (e) {
-        if ($(e.target).closest(".front-nav-btn").length) return;
         pointerStartX = e.clientX;
         pointerStartY = e.clientY;
     });
